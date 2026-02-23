@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alimentação Saudável sem Complicação</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8f1; /* Fundo verde bem clarinho */
+            color: #333;
+        }
+        
+        /* Cabeçalho que pega a tela toda de ponta a ponta */
+        .header {
+            background: linear-gradient(135deg, #4caf50, #2e7d32);
+            color: white;
+            padding: 60px 20px 80px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 18px;
+            margin-top: 15px;
+            font-weight: 300;
+            opacity: 0.95;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Cartão do formulário sobreposto ao cabeçalho */
+        .form-container {
+            max-width: 450px;
+            margin: -40px auto 50px auto; /* Margem negativa para "subir" no cabeçalho */
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .form-container p {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #555;
+            line-height: 1.5;
+            font-size: 15px;
+        }
+
+        /* Estilos do Formulário */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+        .input-group label {
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #2e7d32;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        input {
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+            border-color: #4caf50;
+        }
+        button {
+            background-color: #ff9800; /* Botão laranja para alto contraste */
+            color: white;
+            border: none;
+            padding: 16px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.3s;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #e68a00;
+            transform: translateY(-2px); /* Efeito de elevação ao passar o mouse */
+        }
+        
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            padding-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Alimentação Saudável no Dia a Dia</h1>
+        <p>Descubra como comer bem, ter mais energia e melhorar sua saúde sem gastar horas na cozinha ou fazer dietas malucas.</p>
+    </div>
+
+    <div class="form-container">
+        <p>Cadastre-se para receber gratuitamente nosso guia com estratégias práticas e receitas rápidas para transformar sua rotina.</p>
+        
+        <form action="https://formspree.io/f/mjgeprdq" method="POST">
+            <div class="input-group">
+                <label for="nome">Como podemos te chamar?</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="email">Onde enviamos o material?</label>
+                <input type="email" id="email" name="email" placeholder="Seu melhor e-mail" required>
+            </div>
+
+            <button type="submit">Quero Receber as Estratégias</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        Fique tranquilo(a), nós não enviamos spam. Seu e-mail está seguro.
+    </div>
+
+</body>
+</html>
